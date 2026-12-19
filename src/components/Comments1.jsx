@@ -1,7 +1,6 @@
 import React from 'react'
 import CommentBox1 from './CommentBox1'
 
-
 const data=[
     {userName:"Bobby",comment:"Lorem ipsum dolor sit amet."},
     {userName:"Deepak",comment:"Lorem ipsum dolor sit amet.",replies:[
@@ -38,7 +37,8 @@ const data=[
 const Comments1 = () => {
   return (
     <div>
-      <CommentBox1 data={data}/>
+    
+    <CommentBox1 data={data}/>
     </div>
   )
 }

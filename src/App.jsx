@@ -1,4 +1,4 @@
-import Comments from "./components/Comments"
+// import Comments from "./components/Comments"
 import Comments1 from "./components/Comments1"
 
 
